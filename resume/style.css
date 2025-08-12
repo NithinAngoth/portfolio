@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* --color1: #E8ECD7; */
+    /*#8BC34A*/
+    --color1: #3A3A00;
+}
+
+body, html {
+    /* background-color: rgba(114, 140, 94, 0.8); Slight opacity for background color */
+    width: 100%;
+    /* height: 100%; Ensure it takes full height */
+    background-image: url("../images/bg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: var(--color1);
+    font-weight: bold;
+    position: absolute;
+    /* top: 50%;
+    left: 50%; */
+    /* transform: translate(-50%, -50%); */
+    
+}
+
+header {
+    font-weight: bold;
+    margin-top: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: var(--color1);
+    padding: 20px 50px;
+    position: sticky;
+    top: 0; /* Fixed to the top of the viewport */
+    /*background-color: rgba(0, 0, 0, 0.8); /* Add background color for visibility */
+    box-shadow: 0 5px 8px 3px rgba(0, 0, 0, 0.4);
+    z-index: 999;
+    background-color: #65aa15;
+
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.logo img {
+    width: 50px;
+    border-radius: 50%;
+}
+
+span {
+    margin-left: 20px;
+}
+
+.navigative {
+    display: flex;
+    gap: 20px;
+}
+
+.navigative a {
+    font-size: 24px;
+    color: var(--color1);
+    text-decoration: none;
+}
+
+.navigative a:hover {
+    color: green;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+   /* z-index: 1;*/
+    /* background-color: rgba(48, 162, 277, 1); */
+  }
+  
+  h2 {
+    /* text-align: center; */
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  hr {
+    /* border: none;
+    border-top: 2px solid #00ff00;
+    margin: 10px auto; */
+    width: 10%;
+  }
+  
+  /* Resume Content Grid */
+  .resume-content {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 20px;
+  }
+  
+  .resume-span{
+    font-size: 26px;
+  }
+  .resume-summary,
+  .frontend-skills {
+    /* background: #fff; */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .resume-summary .summary-title {
+    margin-bottom: 20px;
+  }
+  
+  .resume-summary .summary-title span {
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    /* display: flex; */
+    margin-bottom: 10px;
+    margin-right: 20px;
+  }
+  
+  .resume-summary .summary-info p {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  .resume-summary ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .resume-summary ul li {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+  }
+  
+  .fa-circle {
+    margin-right: 8px;
+  }
+  
+  /* Frontend Skills Grid */
+  .frontend-skills h3 {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+  }
+  
+  .skill-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .skill-item img {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 10px;
+  }
+  
+  .skill-item p {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #555;
+  }
+
+button{
+  background-color: #65aa15;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 50px;
+  margin-top: 50px;
+  margin-left: 20px;
+}
+
+footer{
+    margin-top: 40px;
+}
+
+.foo-icons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.icons{
+    margin-top: 10px;
+    display: flex;
+    gap: 20px;
+}

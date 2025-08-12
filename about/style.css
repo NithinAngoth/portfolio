@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  :root{
+    /* --color1: #C2FFC7; */
+    --color1: #E8ECD7;
+  }
+
+
+
+  .back{
+    /* The image used */
+    background-image: url("../images/spring_security_lg.png");
+    
+    /* Add the blur effect */
+    filter: blur(8px);
+    -webkit-filter: blur(8px);
+    
+    /* Full height */
+    height: 100%; 
+    position: sticky;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+  /* Position text in the middle of the page/image */
+  .main{
+    background-color: rgb(1, 5, 6); /* Fallback color */
+    background-color: rgba(0,0,0, 0.3); /* Black w/opacity/see-through */
+    color: var(--color1);
+    font-weight: bold;
+    /* border: 3px solid #f1f1f1; */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    padding: 30px;
+    /* margin: 10px 0 70px 0; */
+    /* text-align: center; */
+  }
+
+header{
+    /* margin-top: 30px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: var(--color1);
+    padding: 20px 50px;
+    position: sticky;
+    z-index: 999;
+    top: -10px;
+    box-shadow: 0 5px 8px 3px rgba(0,0,0,0.4);
+    position: sticky;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.logo img{
+    width: 50px;
+    border-radius: 50%;
+}
+
+span{
+    margin-left: 20px;
+}
+menu{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    /* padding: 30px */
+    margin-right: 100px;
+}
+
+.navigative{
+    display: flex;
+    gap: 20px;
+}
+
+.navigative a{
+    font-size: 24px;
+    color: var(--color1);
+    text-decoration: none;
+}
+
+.navigative a:hover{
+    color: green;
+}
+
+.container{
+    margin-top: 20px;
+}
+
+.container h3 hr{
+    width: 100px;
+}
+
+img{
+    color: var(--color1);
+    border-radius: 230px;
+    background-color: #6DB33F;
+    box-shadow: 0 0 100px #6DB33F;
+    
+    
+}
+
+.container h1{
+    margin-top: 10px;
+}
+.about-content{
+    /* width: 100; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.about-matter .about-span{
+    font-size: 19px;
+}
+
+
+.about-content img{
+    margin: 45px;
+    width: 30%;
+    border-radius: 50%;
+}
+
+.about-matter{
+    /* width: 100; */
+    /* border: 1px solid black; */
+    margin: 0px 10px 0 0px;
+    padding: 10px;
+
+}
+
+.about-content{
+    position: relative;
+    overflow: hidden;
+}
+
+.about-content img{
+    background-attachment: fixed;
+}
+
+.about-matter h2{
+    font-size: 45px;
+    z-index: 2;
+
+}
+
+/* .scroll{
+    position: fixed;
+} */
+
+.about-matter{
+    /* overflow: hidden; */
+    max-height: 200px; /* Set a specific height */
+    overflow-x: auto;  /* Enable vertical scrolling inside the container */
+    padding: 10px;     /* Add padding for inner content */
+    /*border: 1px solid #ccc; /* Optional: Add a border for clarity */
+    /*background-color: #f9f9f9; /* Optional: Background color */
+    border-radius: 5px; /* Optional: Rounded corners */
+    box-sizing: border-box; /* Ensure padding doesn’t affect dimensions */
+    width: 100%; /* Ensure it fits the parent container */
+}
+
+
+
+/* .head{
+    display: flex;
+    flex-direction: column;
+}
+
+.head h3{
+    margin-left: 560px;
+} 
+
+.head h1{
+    margin-left: 560px;
+}  */
+
+ul{
+    list-style: none;
+}
+
+.foo-icons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.icons{
+    margin-top: 10px;
+    display: flex;
+    gap: 20px;
+}

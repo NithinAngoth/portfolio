@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%; /* Set height to 100% for natural scrolling */
+    margin: 0;
+    overflow-x: hidden; /* Prevent horizontal overflow */
+}
+
+body {
+    display: flex;
+    flex-direction: column; /* Stack content vertically */
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #111; /* Or your preferred background */
+}
+
+:root {
+    --color1: #E8ECD7;
+}
+
+/* Background blur */
+.back {
+    background-image: url("../images/spring_security_lg.png");
+    filter: blur(8px);
+    -webkit-filter: blur(8px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -1; /* Push it to the background */
+}
+
+/* Main content */
+.main {
+    background-color: rgba(0, 0, 0, 0.3);
+    color: var(--color1);
+    font-weight: bold;
+    z-index: 2;
+    width: 100%;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: var(--color1);
+    padding: 20px 50px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Sticky header background */
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Contact Form */
+.form-content {
+    max-width: 600px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+    color: #fff;
+    box-shadow: -8px 8px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 1s ease;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row-name,
+.row-email {
+    flex: 1;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #333;
+    border: 1px solid #444;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+button {
+    width: 100px;
+    padding: 12px;
+    font-size: 18px;
+    color: #fff;
+    background-color: #28a745;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    align-self: center;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: var(--color1);
+    text-align: center;
+    padding: 10px;
+}
+
+.foo-icons {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.icons {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+}

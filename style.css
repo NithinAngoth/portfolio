@@ -1,0 +1,197 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  :root{
+    /* --color1: #C2FFC7; */
+    --color1: #E8ECD7;
+  }
+
+
+
+  .back{
+    /* The image used */
+    background-image: url("./images/spring_security_lg.png");
+    
+    /* Add the blur effect */
+    filter: blur(8px);
+    -webkit-filter: blur(8px);
+    
+    /* Full height */
+    height: 100%; 
+    
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+  /* Position text in the middle of the page/image */
+  .main{
+    background-color: rgb(1, 5, 6); /* Fallback color */
+    background-color: rgba(0,0,0, 0.3); /* Black w/opacity/see-through */
+    color: var(--color1);
+    font-weight: bold;
+    /* border: 3px solid #f1f1f1; */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 100%;
+    padding: 30px;
+    /* margin: 10px 0 70px 0; */
+    /* text-align: center; */
+  }
+
+header{
+    /* margin-top: 30px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: var(--color1);
+    padding: 20px 50px;
+    position: sticky;
+    /* z-index: 999; */
+    top: -10px;
+    box-shadow: 0 5px 8px 3px rgba(0,0,0,0.4);
+    position: sticky;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.logo img{
+    width: 50px;
+    border-radius: 50%;
+}
+
+span{
+    margin-left: 20px;
+}
+menu{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    /* padding: 30px */
+    margin-right: 100px;
+}
+
+.navigative{
+    display: flex;
+    gap: 20px;
+}
+
+.navigative a{
+    font-size: 24px;
+    color: var(--color1);
+    text-decoration: none;
+}
+
+.navigative a:hover{
+    color: green;
+}
+
+ /* main{
+    margin-bottom: 20px;
+ } */
+
+.home-content{
+    /* margin-top: 40px; */
+    position: relative;
+    width: 100%;
+    display: flex;
+    height: 75vh;
+    justify-content: space-between;
+    gap: 20%;
+    /* margin-top: 20px; */
+    
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    padding: 0px 10% 0;
+    text-decoration: none;
+    color: var(--color1);
+
+}
+
+/* .home-content .personal{
+    color: rgb(255, 255, 255);
+} */
+
+.home-content .personal h3{
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.home-content .personal h1{
+    font-size: 56px;
+    font-weight: 700;
+    margin:  -3px 0;
+}
+
+
+
+.home-img{
+    color: var(--color1);
+    border-radius: 230px;
+    background-color: #6DB33F;
+    box-shadow: 0 0 100px #6DB33F;
+
+
+}
+
+
+.home-img:hover{
+    background-color: #d49c19;
+    animation: backwards;
+}
+
+.home-img .img1{
+    border-radius: 50px;
+    color: var(--color1);
+}
+
+.img1 img{
+    width: 350px;
+    border-radius: 60%; 
+} 
+
+.personal .btn{
+    margin-top: 10px;
+    width: 20%;
+    height: 50px;
+    border-radius: 20px;
+
+}
+
+.btn:hover{
+    color:var(--color1);
+    background-color: #6DB33F;
+}
+
+
+.foo-icons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.icons{
+    margin-top: 10px;
+    display: flex;
+    gap: 20px;
+}

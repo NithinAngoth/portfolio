@@ -1,0 +1,334 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    /* overflow: hidden;*/
+     width: 100%;
+    margin: 0px;
+    /*font-family: Arial, Helvetica, sans-serif; */
+
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%; /* Set height to 100% for natural scrolling */
+    margin: 0;
+    overflow-x: hidden; /* Prevent horizontal overflow */
+  }
+
+
+
+
+
+  :root{
+    /* --color1: #C2FFC7; */
+    --color1: #E8ECD7;
+  }
+
+
+
+  .back{
+    /* background-image: url("../images/spring_security_lg.png");
+    filter: blur(8px);
+    -webkit-filter: blur(8px);
+    height: 100%; 
+    position: sticky;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed; */
+
+    background-image: url("../images/spring_security_lg.png");
+    filter: blur(8px);
+    -webkit-filter: blur(8px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -1;
+}
+  /* Position text in the middle of the page/image */
+ .main{
+    background-color: rgb(1, 5, 6);
+    background-color: rgba(0,0,0, 0.3); 
+    color: var(--color1);
+    font-weight: bold;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    padding: 30px;
+
+    /* background-color: rgba(0, 0, 0, 0.3);
+    color: var(--color1);
+    font-weight: bold;
+    z-index: 2;
+    width: 100%;
+    padding: 30px;
+    text-align: center; */
+  }
+
+header{
+    /* margin-top: 80px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: var(--color1);
+    padding: 20px 50px;
+    position: sticky;
+    z-index: 999;
+    top: -10px;
+    box-shadow: 0 5px 8px 3px rgba(0,0,0,0.4);
+    position: sticky;
+
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: var(--color1);
+    padding: 20px 50px;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.4);  */
+
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.logo img{
+    width: 50px;
+    border-radius: 50%;
+}
+
+span{
+    margin-left: 20px;
+}
+menu{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    /* padding: 30px */
+    margin-right: 100px;
+}
+
+.navigative{
+    display: flex;
+    gap: 20px;
+}
+
+.navigative a{
+    font-size: 24px;
+    color: var(--color1);
+    text-decoration: none;
+}
+
+.navigative a:hover{
+    color: green;
+}
+
+.head{
+    width: 100%;
+    margin-right: 600%;
+}
+
+.container{
+    margin-top: 20px;
+}
+
+.container h3 hr{
+    width: 100px;
+}
+
+img{
+    color: var(--color1);
+    border-radius: 230px;
+    background-color: #6DB33F;
+    box-shadow: 0 0 100px #6DB33F;
+    
+    
+}
+
+
+.container .head h1{
+    margin-top: 10px;
+    font-size: 20px;
+    position: sticky;
+}
+
+
+.contact-grid .contact-infor{
+    margin-left: 80px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(252px, 1fr));
+    gap: 50px;
+    padding: 20px;
+    width: 90%;
+    max-width: 1200px;
+}
+
+
+.contact-item {
+    display: flex;
+    /* width: 20%; */
+    align-items: center;
+    /* background-color: #222; */
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Icon Styling */
+.contact-item i {
+    font-size: 30px;
+    color: #28a745; /* Green color */
+    margin-right: 15px;
+}
+
+/* Heading and Paragraph Styling */
+.contact-item h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.contact-item p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #bbb;
+}
+
+/* General Form Styling */
+.form-content {
+    width: 100%;
+    max-width: 600px;
+    /* margin: 0 auto; */
+    padding: 20px;
+
+    /*background-color: rgba(0, 0, 0, 0.8); /* Semi-transparent black background */
+    border-radius: 10px;
+    color: #fff;
+    /* margin-left: 50px; */
+    /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); */
+    margin-top: 20px;
+    margin-left: 30%;
+    box-shadow: -8px 8px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 1s ease;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center;
+    align-items: center; */
+    
+    gap: 15px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row-name, .row-email {
+    flex: 1; /* Ensures both fields in the row are equal width */
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    color: #fff;
+    /*background-color: #333; /* Dark input background */
+    border: 1px solid #444; /* Border to match the theme */
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.2s ease;
+    /* margin-left: 250px; */
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #bbb; /* Placeholder color */
+}
+
+input:focus,
+textarea:focus {
+    border-color: #28a745; /* Green border on focus */
+}
+
+textarea {
+    resize: none; /* Disable resizing */
+    height: 100px;
+}
+
+button {
+    width: 100px;
+    padding: 12px;
+    font-size: 18px;
+    color: #fff;
+    background-color: #28a745; /* Green background for the button */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    /* margin-bottom: 20px; */
+    margin-left: 250px;
+}
+
+button:hover {
+    background-color: #218838; /* Slightly darker green on hover */
+}
+
+button:active {
+    transform: scale(0.98); /* Slight scale effect on click */
+}
+
+/* Responsive Design
+@media (max-width: 600px) {
+    .row {
+        flex-direction: column;
+        gap: 10px;
+    }
+} */
+
+footer{
+    margin-top: 20px;
+}
+
+
+.foo-icons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.icons{
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+}
+
